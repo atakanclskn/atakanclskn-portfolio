@@ -10,6 +10,7 @@ import { saveContactMessage, getContactMessages, updateContactMessage, deleteCon
 import { signInWithGoogle, logOut, onAuthChange } from './firebase';
 import { OWNER_FLAG_KEY } from './analytics.service';
 import { notifyNewMessage } from './notify';
+import { DEFAULT_AVATAR_URL, resolveAvatarUrl } from './profileImage';
 import { User } from 'firebase/auth';
 
 // Default Data Constants (Moved from App.tsx)
@@ -82,7 +83,7 @@ const DEFAULT_PROFILE: Profile = {
     titles: ['Software Engineer'],
     bio: 'Software Engineer and Designer specializing in building exceptional digital experiences.',
     status: 'Available for new projects',
-    avatarUrl: 'https://github.com/atakanclskn.png'
+    avatarUrl: DEFAULT_AVATAR_URL
 };
 
 const DEFAULT_HERO: HeroContent = {
@@ -349,7 +350,7 @@ export const AdminProvider: React.FC<{ children: ReactNode }> = ({ children }) =
   const applyData = (data: LoadedData) => {
     if (data.profile) {
       const p = data.profile as any;
-      setProfileState(p);
+      setProfileState({ ...p, avatarUrl: resolveAvatarUrl(p.avatarUrl) });
       if (p.heroContent) setHeroContentState(p.heroContent);
       if (p.aboutContent) setAboutContentState(p.aboutContent);
       if (p.statsContent) setStatsContentState(p.statsContent);

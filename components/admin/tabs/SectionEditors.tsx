@@ -4,6 +4,7 @@ import { useAdmin } from '../../../lib/adminContext';
 import { updateMultiLangText } from '../../../lib/multiLangHelper';
 import { MultiLangText } from '../../../types';
 import { TagInput } from '../TagInput';
+import { ImageField } from '../ImageField';
 import { Card, Field, inputClass } from '../ui';
 
 type Lang = 'EN' | 'TR';
@@ -50,6 +51,21 @@ export const HeroEditor: React.FC<{ editLang: Lang }> = ({ editLang }) => {
         <Field label={`${tr ? 'Durum rozeti' : 'Status badge'} (${editLang})`}>
           <input type="text" value={text(heroContent.status, editLang)} onChange={(e) => setText('status', e.target.value)} className={inputClass} placeholder={tr ? 'Yeni projeler için uygun' : 'Available for new projects'} />
         </Field>
+      </Card>
+
+      <Card
+        title={tr ? 'Profil fotoğrafı' : 'Profile photo'}
+        description={tr ? 'Hakkımda bölümünde ortada görünür. Yüklenen dosya Vercel Blob üzerinde tutulur, GitHub\'a bağlı değildir.' : 'Shown in the center of the About section. Uploaded files are stored on Vercel Blob, not fetched from GitHub.'}
+      >
+        <ImageField
+          value={profile.avatarUrl}
+          onChange={(avatarUrl) => updateProfile({ ...profile, avatarUrl })}
+          lang={editLang}
+          folder="profile"
+          hint={tr ? 'Kare, en az 400×400 px bir fotoğraf önerilir' : 'A square photo of at least 400×400 px works best'}
+          previewClassName="h-56"
+          fit="contain"
+        />
       </Card>
 
       <Card title={tr ? 'Düğmeler' : 'Buttons'}>
