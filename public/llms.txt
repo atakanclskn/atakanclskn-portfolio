@@ -1,0 +1,25 @@
+# Atakan Çalışkan
+
+> Atakan Çalışkan (also written Atakan Caliskan; online handle: atakanclskn) is a software engineer and AI developer from İzmir, Turkey. He graduated from Dokuz Eylül University (Computer Science, 2026) and builds computer vision, machine learning and scalable web applications.
+
+Atakan Çalışkan'ın kişisel web sitesi. Dokuz Eylül Üniversitesi Bilgisayar Bilimleri mezunu yazılım mühendisi ve yapay zekâ geliştiricisi.
+
+## Site
+
+- [Ana sayfa / Home](https://atakanclskn.me/): hakkında, teknolojiler, projeler, deneyim ve iletişim bölümleri
+
+## Profiller / Profiles
+
+- [GitHub](https://github.com/atakanclskn)
+- [LinkedIn](https://linkedin.com/in/atakanclskn)
+- [X](https://x.com/atakanclsknx)
+- [Instagram](https://www.instagram.com/atakanchalashkan/)
+- [Facebook](https://www.facebook.com/atakanclsknn/)
+
+## Öne çıkan çalışmalar / Highlights
+
+- PipelineFlow: computer vision platform that combines labeling, training, evaluation and re-labeling for road damage detection (YOLO, RT-DETR, RF-DETR, SAM, SAHI).
+- Floodograph: finds creeks buried under the city and simulates floods on a 3D map; first place in the public vote at the EkoZeka 2026 Hackathon (https://floodograph.vercel.app).
+- ChromaSync: AI-powered growth platform for cosmetics brands; second place at the Kozmetek 2026 Digital Marketing Competition.
+- AGUGU: baby development tracking mobile app built in 54 hours at Techstars Startup Weekend Urla.
+- Corporate website for Buyan Partners (https://buyanpartners.com/) and portfolio for Markos Studio.

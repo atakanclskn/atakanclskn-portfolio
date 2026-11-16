@@ -1,8 +1,16 @@
 
-import React from 'react';
+import React, { useEffect } from 'react';
 import { Home, ArrowLeft, Terminal } from 'lucide-react';
 
 export const NotFound: React.FC = () => {
+  // Hosting answers every unknown path with the app (HTTP 200), so keep these pages out of the index
+  useEffect(() => {
+    const robots = document.querySelector('meta[name="robots"]');
+    const previous = robots?.getAttribute('content') ?? 'index, follow';
+    robots?.setAttribute('content', 'noindex, follow');
+    return () => robots?.setAttribute('content', previous);
+  }, []);
+
   return (
     <div className="min-h-screen flex items-center justify-center bg-gray-50 dark:bg-[#050505] transition-colors duration-300 relative overflow-hidden">
       {/* Background grid */}

@@ -197,9 +197,9 @@ const DEFAULT_NAVBAR: NavbarSettings = {
 
 const DEFAULT_SETTINGS: SiteSettings = {
   favicon: undefined,
-  metaTitle: { EN: 'Atakan Çalışkan - Software Engineer & Designer', TR: 'Atakan Çalışkan - Yazılım Mühendisi & Tasarımcı' },
-  metaDescription: { EN: 'Portfolio of Atakan Çalışkan - Software Engineer and Designer specializing in building exceptional digital experiences.', TR: 'Atakan Çalışkan - Olağanüstü dijital deneyimler oluşturmada uzmanlaşmış Yazılım Mühendisi ve Tasarımcı portföyü.' },
-  metaKeywords: { EN: 'software engineer, developer, designer, portfolio, react, typescript', TR: 'yazılım mühendisi, geliştirici, tasarımcı, portfolyo, react, typescript' },
+  metaTitle: { EN: 'Atakan Çalışkan | Software Engineer & AI Developer', TR: 'Atakan Çalışkan | Yazılım Mühendisi & Yapay Zekâ Geliştiricisi' },
+  metaDescription: { EN: 'Atakan Çalışkan (atakanclskn): software engineer and AI developer from İzmir. Computer vision, machine learning and web projects, experience and contact.', TR: 'Atakan Çalışkan (atakanclskn): Yazılım Mühendisi ve Yapay Zekâ Geliştiricisi. Bilgisayarlı görü, makine öğrenmesi ve web projeleri, deneyim ve iletişim.' },
+  metaKeywords: { EN: 'Atakan Çalışkan, Atakan Caliskan, atakanclskn, software engineer, AI developer, computer vision, machine learning, React, TypeScript, Python, İzmir, portfolio', TR: 'Atakan Çalışkan, Atakan Caliskan, atakanclskn, Yazılım Mühendisi, Yapay Zeka Geliştiricisi, Bilgisayarlı Görü, Makine Öğrenmesi, React, TypeScript, Python, İzmir, Portfolyo' },
   ogImage: undefined,
   defaultTheme: 'system',
   techStackSpeed: 0.5
