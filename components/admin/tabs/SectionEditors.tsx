@@ -73,7 +73,12 @@ export const HeroEditor: React.FC<{ editLang: Lang }> = ({ editLang }) => {
           <Field label={`${tr ? 'Ana düğme metni' : 'Primary button text'} (${editLang})`} hint={tr ? 'Projeler bölümüne kaydırır.' : 'Scrolls to the projects section.'}>
             <input type="text" value={text(heroContent.ctaText, editLang)} onChange={(e) => setText('ctaText', e.target.value)} className={inputClass} />
           </Field>
-          <Field label={tr ? 'CV bağlantısı' : 'Resume link'}>
+          <Field
+            label={tr ? 'CV bağlantısı' : 'Resume link'}
+            hint={tr
+              ? "`/cv` yazarsanız site Türkçeyken Türkçe CV, İngilizceyken İngilizce CV (`/cv-en`) açılır."
+              : 'Enter `/cv` and the site opens the Turkish résumé in Turkish and the English one (`/cv-en`) in English.'}
+          >
             <input type="url" value={heroContent.resumeLink} onChange={(e) => setHeroContent({ ...heroContent, resumeLink: e.target.value })} className={inputClass} placeholder="https://" />
           </Field>
         </div>

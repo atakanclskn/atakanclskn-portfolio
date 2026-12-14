@@ -36,6 +36,9 @@ export const Hero: React.FC<HeroProps> = ({ profile }) => {
     return () => clearInterval(interval);
   }, [titles.length]);
 
+  // "/cv" is the site's own résumé address: English visitors get the English PDF (/cv-en) first
+  const resumeHref = heroContent.resumeLink === '/cv' && lang === 'EN' ? '/cv-en' : heroContent.resumeLink;
+
   const scrollToProjects = (e: React.MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault();
     const element = document.getElementById('projects');
@@ -102,7 +105,7 @@ export const Hero: React.FC<HeroProps> = ({ profile }) => {
           </a>
           
           <a 
-            href={heroContent.resumeLink}
+            href={resumeHref}
             target="_blank"
             rel="noopener noreferrer"
             className="w-full sm:w-auto px-8 py-4 bg-white dark:bg-white/5 border border-gray-200 dark:border-white/10 text-gray-900 dark:text-white rounded-full font-bold text-sm hover:bg-gray-50 dark:hover:bg-white/10 transition-colors flex items-center justify-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/60"

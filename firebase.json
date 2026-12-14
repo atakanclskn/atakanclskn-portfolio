@@ -16,8 +16,50 @@
     ],
     "rewrites": [
       {
+        "source": "/cv",
+        "destination": "/cv.pdf"
+      },
+      {
+        "source": "/cv-en",
+        "destination": "/cv-en.pdf"
+      },
+      {
         "source": "**",
         "destination": "/index.html"
+      }
+    ],
+    "headers": [
+      {
+        "source": "/cv",
+        "headers": [
+          { "key": "Content-Disposition", "value": "inline; filename=\"Atakan_Caliskan_CV.pdf\"" },
+          { "key": "X-Robots-Tag", "value": "noindex" },
+          { "key": "Cache-Control", "value": "public, max-age=300" }
+        ]
+      },
+      {
+        "source": "/cv.pdf",
+        "headers": [
+          { "key": "Content-Disposition", "value": "inline; filename=\"Atakan_Caliskan_CV.pdf\"" },
+          { "key": "X-Robots-Tag", "value": "noindex" },
+          { "key": "Cache-Control", "value": "public, max-age=300" }
+        ]
+      },
+      {
+        "source": "/cv-en",
+        "headers": [
+          { "key": "Content-Disposition", "value": "inline; filename=\"Atakan_Caliskan_CV_EN.pdf\"" },
+          { "key": "X-Robots-Tag", "value": "noindex" },
+          { "key": "Cache-Control", "value": "public, max-age=300" }
+        ]
+      },
+      {
+        "source": "/cv-en.pdf",
+        "headers": [
+          { "key": "Content-Disposition", "value": "inline; filename=\"Atakan_Caliskan_CV_EN.pdf\"" },
+          { "key": "X-Robots-Tag", "value": "noindex" },
+          { "key": "Cache-Control", "value": "public, max-age=300" }
+        ]
       }
     ]
   }

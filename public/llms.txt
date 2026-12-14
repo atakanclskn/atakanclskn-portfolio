@@ -7,6 +7,8 @@ Atakan Çalışkan'ın kişisel web sitesi. Dokuz Eylül Üniversitesi Bilgisaya
 ## Site
 
 - [Ana sayfa / Home](https://atakanclskn.me/): hakkında, teknolojiler, projeler, deneyim ve iletişim bölümleri
+- [CV (PDF, Türkçe)](https://atakanclskn.me/cv): özgeçmiş
+- [CV (PDF, English)](https://atakanclskn.me/cv-en): résumé
 
 ## Profiller / Profiles
 
