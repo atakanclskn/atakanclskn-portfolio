@@ -1,0 +1,8 @@
+{
+  "functions": {
+    "api/mcp.ts": {
+      "includeFiles": "node_modules/@sparticuz/chromium/bin/**",
+      "maxDuration": 120
+    }
+  }
+}
